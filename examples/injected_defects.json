@@ -1,0 +1,34 @@
+[
+ {
+  "row": 5,
+  "code": "DATE"
+ },
+ {
+  "row": 9,
+  "code": "BRN_CHECKSUM"
+ },
+ {
+  "row": 13,
+  "code": "BRN_FORMAT"
+ },
+ {
+  "row": 17,
+  "code": "VAT_MISMATCH"
+ },
+ {
+  "row": 21,
+  "code": "LINE_MISMATCH"
+ },
+ {
+  "row": 25,
+  "code": "TOTAL_MISMATCH"
+ },
+ {
+  "row": 29,
+  "code": "AMOUNT"
+ },
+ {
+  "row": 50,
+  "code": "DUPLICATE"
+ }
+]
