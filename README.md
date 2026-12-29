@@ -1,8 +1,19 @@
 # invoice-csv-tidy (`csvtidy`)
 
+[![test](https://github.com/fieldonelab/invoice-csv-tidy/actions/workflows/test.yml/badge.svg)](https://github.com/fieldonelab/invoice-csv-tidy/actions/workflows/test.yml)
+[![license: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+
 견적서·세금계산서 목록을 내려받은 CSV 가 **들쭉날쭉할 때 정리하고 점검**하는 작은 도구입니다(표준 라이브러리만). 정리본 CSV 와 「어느 행이 왜 의심스러운지」 목록, 월별·거래처별 합계를 만듭니다.
 
 > 필드원랩이 직접 만든 **견본**입니다. 예제 자료는 모두 **시험용 가짜**(상호·사업자번호·금액)이며 실제 거래와 무관합니다. 세무·회계 자문이 아닙니다.
+
+**3줄로 재현**
+
+```sh
+pip install -e ".[dev]"
+pytest -q --cov=csvtidy   # 시험 + 커버리지
+csvtidy tidy examples/invoices_dirty.csv -o clean.csv --issues issues.md
+```
 
 ![찾은 문제](figures/01_issues_found.png)
 
