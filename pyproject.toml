@@ -1,0 +1,23 @@
+[project]
+name = "csvtidy"
+version = "0.1.0"
+description = "견적서·세금계산서 CSV 정리·점검 도구(시험용 가짜 자료) — 필드원랩"
+requires-python = ">=3.10"
+dependencies = []
+license = { text = "MIT" }
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "matplotlib>=3.8"]
+
+[project.scripts]
+csvtidy = "csvtidy.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["csvtidy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
